@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "1-01",
+    "lesson": 1,
+    "type": "single_choice",
+    "question": "哪个不是希冀平台创建基础智能体的四个要素？",
+    "options": {
+      "A": "年龄",
+      "B": "简介",
+      "C": "名称",
+      "D": "提示词"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "1-02",
+    "lesson": 1,
+    "type": "single_choice",
+    "question": "哪一项描述智能体的行为规则和交互逻辑？",
+    "options": {
+      "A": "名称",
+      "B": "简介",
+      "C": "提示词",
+      "D": "开场白"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "1-03",
+    "lesson": 1,
+    "type": "single_choice",
+    "question": "要让智能体准确执行指定功能，哪项设计最重要？",
+    "options": {
+      "A": "名称",
+      "B": "提示词",
+      "C": "简介",
+      "D": "开场白"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "1-04",
+    "lesson": 1,
+    "type": "single_choice",
+    "question": "什么最能证明智能体设计成功？",
+    "options": {
+      "A": "名称新颖",
+      "B": "简介简洁",
+      "C": "实测能正确响应用户指令",
+      "D": "开场白吸引人"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "1-05",
+    "lesson": 1,
+    "type": "single_choice",
+    "question": "如何让交互更自然友好？",
+    "options": {
+      "A": "写复杂的提示词",
+      "B": "经常换名字和简介",
+      "C": "忽略用户反馈",
+      "D": "写好开场白并引导用户开始"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "1-06",
+    "lesson": 1,
+    "type": "true_false",
+    "question": "相比一般聊天机器人，课件中的智能体有明确的目标和行为规则。",
+    "answer": true
+  },
+  {
+    "id": "1-07",
+    "lesson": 1,
+    "type": "true_false",
+    "question": "设计提示词不必考虑行为逻辑和用户交互。",
+    "answer": false
+  },
+  {
+    "id": "1-08",
+    "lesson": 1,
+    "type": "true_false",
+    "question": "名称应该简洁清楚地体现智能体的功能。",
+    "answer": true
+  },
+  {
+    "id": "1-09",
+    "lesson": 1,
+    "type": "true_false",
+    "question": "开场白只为吸引注意，对实际使用没有影响。",
+    "answer": false
+  },
+  {
+    "id": "1-10",
+    "lesson": 1,
+    "type": "true_false",
+    "question": "测试一次就足以确认智能体功能正常。",
+    "answer": false
+  },
+  {
+    "id": "1-11",
+    "lesson": 1,
+    "type": "fill_blank",
+    "question": "智能体是能够＿＿、＿＿并执行特定任务的 AI 系统。",
+    "answer": [
+      [
+        "感知环境",
+        "感知"
+      ],
+      [
+        "做出决策",
+        "规划行动",
+        "自主决策",
+        "规划"
+      ]
+    ]
+  },
+  {
+    "id": "1-12",
+    "lesson": 1,
+    "type": "fill_blank",
+    "question": "设计智能体时，提示词的作用是＿＿。",
+    "answer": [
+      [
+        "明确任务，规定行为规则和交互方式",
+        "定义智能体的行为规则和交互逻辑"
+      ]
+    ]
+  },
+  {
+    "id": "1-13",
+    "lesson": 1,
+    "type": "fill_blank",
+    "question": "基础智能体的四要素是名称、＿＿、提示词、＿＿。",
+    "answer": [
+      [
+        "简介"
+      ],
+      [
+        "开场白"
+      ]
+    ]
+  },
+  {
+    "id": "1-14",
+    "lesson": 1,
+    "type": "fill_blank",
+    "question": "希冀平台上，用来引导用户开始使用的部分是＿＿。",
+    "answer": [
+      [
+        "开场白"
+      ]
+    ]
+  },
+  {
+    "id": "1-15",
+    "lesson": 1,
+    "type": "fill_blank",
+    "question": "测试时，要确保智能体在不同情况下都能＿＿。",
+    "answer": [
+      [
+        "正确响应用户指令并完成预期任务",
+        "准确响应用户指令",
+        "完成预期任务"
+      ]
+    ]
+  },
+  {
+    "id": "1-16",
+    "lesson": 1,
+    "type": "short_answer",
+    "question": "智能体与普通聊天机器人有什么不同？举一个具体例子。",
+    "answer": "聊天机器人多侧重生成当前回复；智能体围绕目标管理状态、按规则推进，必要时使用工具。例：猜数裁判记住同一答案、每轮提示大小，到猜中才结束。"
+  },
+  {
+    "id": "1-17",
+    "lesson": 1,
+    "type": "short_answer",
+    "question": "怎样设计智能体提示词？为「猜数游戏」写一份完整提示词。",
+    "answer": "四段写角色、任务、约束、输出。例：你是猜数裁判；玩家说「开始」后选一个 1–100 的整数，整局不换也不公开；合法输入比谜底大/小分别说「偏大／偏小」，猜中说「答对」并结束；越界或非整数时提示范围且不计次数，「重开」才换数。"
+  },
+  {
+    "id": "2-01",
+    "lesson": 2,
+    "type": "single_choice",
+    "question": "提示词里的 {{var1}} 表示什么？",
+    "options": {
+      "A": "固定文本",
+      "B": "变量占位符",
+      "C": "命令代码",
+      "D": "特殊符号"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "2-02",
+    "lesson": 2,
+    "type": "single_choice",
+    "question": "哪种变量允许用户自由输入内容？",
+    "options": {
+      "A": "布尔变量",
+      "B": "数值变量",
+      "C": "文本变量",
+      "D": "下拉变量"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "2-03",
+    "lesson": 2,
+    "type": "single_choice",
+    "question": "设置变量标签的主要目的是什么？",
+    "options": {
+      "A": "美化界面",
+      "B": "标识变量用途",
+      "C": "增加功能",
+      "D": "减少代码"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "2-04",
+    "lesson": 2,
+    "type": "single_choice",
+    "question": "进阶猜数游戏的 {{var1}} 和 {{var2}} 代表什么？",
+    "options": {
+      "A": "数字范围下限与上限",
+      "B": "得分与剩余次数",
+      "C": "玩家姓名与难度",
+      "D": "游戏时间与分数倍率"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "2-05",
+    "lesson": 2,
+    "type": "single_choice",
+    "question": "为什么在提示词中加入变量？",
+    "options": {
+      "A": "增加代码长度",
+      "B": "减少计算量",
+      "C": "简化界面",
+      "D": "让智能体更灵活"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "2-06",
+    "lesson": 2,
+    "type": "true_false",
+    "question": "{{var1}}、{{var2}} 是提示词中的变量占位符。",
+    "answer": true
+  },
+  {
+    "id": "2-07",
+    "lesson": 2,
+    "type": "true_false",
+    "question": "用户需要自由填写时，下拉变量比文本变量更合适。",
+    "answer": false
+  },
+  {
+    "id": "2-08",
+    "lesson": 2,
+    "type": "true_false",
+    "question": "合适的默认值能让用户更快开始使用。",
+    "answer": true
+  },
+  {
+    "id": "2-09",
+    "lesson": 2,
+    "type": "true_false",
+    "question": "变量标签越复杂，用户越容易理解。",
+    "answer": false
+  },
+  {
+    "id": "2-10",
+    "lesson": 2,
+    "type": "true_false",
+    "question": "改变变量值不会改变智能体行为。",
+    "answer": false
+  },
+  {
+    "id": "2-11",
+    "lesson": 2,
+    "type": "fill_blank",
+    "question": "提示词中可以在使用时动态设置的参数叫＿＿。",
+    "answer": [
+      [
+        "变量"
+      ]
+    ]
+  },
+  {
+    "id": "2-12",
+    "lesson": 2,
+    "type": "fill_blank",
+    "question": "＿＿变量允许自由输入，＿＿变量让用户从预设项中选择。",
+    "answer": [
+      [
+        "文本"
+      ],
+      [
+        "下拉"
+      ]
+    ]
+  },
+  {
+    "id": "2-13",
+    "lesson": 2,
+    "type": "fill_blank",
+    "question": "进阶猜数的两个文本变量分别叫＿＿和＿＿。",
+    "answer": [
+      [
+        "lower_boundary",
+        "区间下限",
+        "下限"
+      ],
+      [
+        "upper_boundary",
+        "区间上限",
+        "上限"
+      ]
+    ]
+  },
+  {
+    "id": "2-14",
+    "lesson": 2,
+    "type": "fill_blank",
+    "question": "写出一个提示词变量占位符：＿＿。",
+    "answer": [
+      [
+        "{{var1}}",
+        "{{var2}}"
+      ]
+    ]
+  },
+  {
+    "id": "2-15",
+    "lesson": 2,
+    "type": "fill_blank",
+    "question": "为保证灵活好用，应合理设置变量的＿＿和＿＿。",
+    "answer": [
+      [
+        "标签",
+        "变量标签"
+      ],
+      [
+        "默认值"
+      ]
+    ]
+  },
+  {
+    "id": "2-16",
+    "lesson": 2,
+    "type": "short_answer",
+    "question": "文本变量和下拉变量有什么区别？各举一个适用场景。",
+    "answer": "例如猜数上限允许自由输入，用文本变量并验证整数范围；「单选／填空／判断」是有限枚举，用下拉。"
+  },
+  {
+    "id": "2-17",
+    "lesson": 2,
+    "type": "short_answer",
+    "question": "设计一个有变量的智能体，并解释为什么这样选择变量。",
+    "answer": "初中学科练习助手：科目、题型用两个必填下拉，避免不支持的值；复习主题可以是文本。开始只出一道题、不提前公布答案，学生回答后再评分并解释；用「数学＋判断」和「英语＋单选」验证切换。"
+  },
+  {
+    "id": "3-01",
+    "lesson": 3,
+    "type": "single_choice",
+    "question": "与没有工具的传统 LLM 相比，工作流智能体的关键区别是什么？",
+    "options": {
+      "A": "界面更美观",
+      "B": "可规划多步任务并使用工具取得实时数据或精确计算",
+      "C": "一定更快",
+      "D": "只能读文本，不能调用程序"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "3-02",
+    "lesson": 3,
+    "type": "single_choice",
+    "question": "ReAct 的 Act 阶段做什么？",
+    "options": {
+      "A": "分析目标并计划",
+      "B": "判断任务是否完成",
+      "C": "查看工具结果",
+      "D": "向具体工具传参并调用"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "3-03",
+    "lesson": 3,
+    "type": "single_choice",
+    "question": "若把智能体比作项目经理，Tools 对应什么？",
+    "options": {
+      "A": "最终交付成果",
+      "B": "经理本人",
+      "C": "团队成员或可调用的软件",
+      "D": "计划文档"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "3-04",
+    "lesson": 3,
+    "type": "single_choice",
+    "question": "本实验的无工具智能体为什么无法准确回答「现在几点」？",
+    "options": {
+      "A": "模型版本太低",
+      "B": "没有实时取数工具",
+      "C": "网络不稳定",
+      "D": "提示词不够清楚"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "3-05",
+    "lesson": 3,
+    "type": "single_choice",
+    "question": "昼夜工作流里的条件判断节点做什么？",
+    "options": {
+      "A": "记录思考过程",
+      "B": "按获取的时间分流",
+      "C": "调计算器",
+      "D": "将语音转成文字"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "3-06",
+    "lesson": 3,
+    "type": "true_false",
+    "question": "按课件说法，「思考链」用来分析当前情况并决定下一步，过程对用户透明可见。",
+    "answer": true
+  },
+  {
+    "id": "3-07",
+    "lesson": 3,
+    "type": "true_false",
+    "question": "ReAct 的 Observe 是去调用工具，而不是观察工具返回的结果。",
+    "answer": false
+  },
+  {
+    "id": "3-08",
+    "lesson": 3,
+    "type": "true_false",
+    "question": "装上 Web_Search 后，无需用户输入任何任务就会自动查询当前时间。",
+    "answer": false
+  },
+  {
+    "id": "3-09",
+    "lesson": 3,
+    "type": "true_false",
+    "question": "工具调用失败时，可以重试、调整参数或向用户反馈，这有助于提高鲁棒性。",
+    "answer": true
+  },
+  {
+    "id": "3-10",
+    "lesson": 3,
+    "type": "true_false",
+    "question": "课件用 Devin 举自主编程的例子，用微软 AutoGen 举多智能体协作的例子。",
+    "answer": true
+  },
+  {
+    "id": "3-11",
+    "lesson": 3,
+    "type": "fill_blank",
+    "question": "本题列出的四个核心概念是智能体、＿＿、工具、＿＿。",
+    "answer": [
+      [
+        "目标",
+        "任务目标",
+        "Goal"
+      ],
+      [
+        "思考链",
+        "规划",
+        "Chain of Thought"
+      ]
+    ]
+  },
+  {
+    "id": "3-12",
+    "lesson": 3,
+    "type": "fill_blank",
+    "question": "ReAct 由＿＿与＿＿组成，形成「思考→行动→＿＿→再思考」循环。",
+    "answer": [
+      [
+        "推理",
+        "思考",
+        "Reason"
+      ],
+      [
+        "行动",
+        "Act"
+      ],
+      [
+        "观察",
+        "Observe"
+      ]
+    ]
+  },
+  {
+    "id": "3-13",
+    "lesson": 3,
+    "type": "fill_blank",
+    "question": "按课堂示例，查询实时信息用＿＿，精确计算用＿＿。",
+    "answer": [
+      [
+        "Web_Search",
+        "网络搜索"
+      ],
+      [
+        "Calculator",
+        "计算器"
+      ]
+    ]
+  },
+  {
+    "id": "3-14",
+    "lesson": 3,
+    "type": "fill_blank",
+    "question": "昼夜课堂实验中，时间在＿＿和＿＿之间输出白天符号，否则输出夜晚符号。写出两个边界。",
+    "answer": [
+      [
+        "06:00",
+        "6:00",
+        "早上6点"
+      ],
+      [
+        "18:00",
+        "晚上6点"
+      ]
+    ]
+  },
+  {
+    "id": "3-15",
+    "lesson": 3,
+    "type": "fill_blank",
+    "question": "工作流智能体借助＿＿与＿＿，弥补基础 LLM 在实时取数、精确计算等方面的不足。",
+    "answer": [
+      [
+        "任务规划",
+        "规划"
+      ],
+      [
+        "工具调用",
+        "调用工具"
+      ]
+    ]
+  },
+  {
+    "id": "3-16",
+    "lesson": 3,
+    "type": "short_answer",
+    "question": "以查询当前时间为例，从决策、信息来源、输出三个角度比较有工具与无工具的智能体。",
+    "answer": "无工具只能讲时区常识，不能取得这一分钟的确切时间；有工具时先定地点和时区，真实取时、核对数据后回答；工具失败就说无法确认。"
+  },
+  {
+    "id": "3-17",
+    "lesson": 3,
+    "type": "short_answer",
+    "question": "设计「自动整理数学错题本」工作流：写明目标，至少三个工具及用途，并解释至少两个「思考→行动→观察」循环。",
+    "answer": "目标：保留原题、首个错误、建议解法。用 OCR 提取题面、计算器核对算式、知识点索引分类并写入错题库。循环一：需要题面→OCR→发现模糊符号就请学生确认；循环二：需要核验解法→调用计算器→看结果并定位出错步骤。最后按知识点归类、对同题去重。"
+  },
+  {
+    "id": "4-01",
+    "lesson": 4,
+    "type": "single_choice",
+    "question": "负责决策并调用工具的是哪个组件？",
+    "options": {
+      "A": "目标",
+      "B": "智能体",
+      "C": "工具",
+      "D": "思考链"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "4-02",
+    "lesson": 4,
+    "type": "single_choice",
+    "question": "两阶段 API 的第一步为何先初始化会话？",
+    "options": {
+      "A": "获得 Session ID 建立会话",
+      "B": "直接拿最终答案",
+      "C": "发送具体任务输入",
+      "D": "直接调外部工具"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "4-03",
+    "lesson": 4,
+    "type": "single_choice",
+    "question": "stream_msg 在课堂 API 里代表什么？",
+    "options": {
+      "A": "最终输出",
+      "B": "会话 ID",
+      "C": "执行中的中间消息",
+      "D": "用户输入"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "4-04",
+    "lesson": 4,
+    "type": "single_choice",
+    "question": "哪个比喻最接近课件里的「思考链」？",
+    "options": {
+      "A": "百科存知识",
+      "B": "经理拆任务和排步骤",
+      "C": "计算器算数",
+      "D": "会议室提供场地"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "4-05",
+    "lesson": 4,
+    "type": "single_choice",
+    "question": "为什么本实验的工作流接口要分两步调用？",
+    "options": {
+      "A": "收两次费",
+      "B": "管理复杂任务的会话状态和执行进度",
+      "C": "一次只能使用一种工具",
+      "D": "Python 必须发送两次请求"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "4-06",
+    "lesson": 4,
+    "type": "true_false",
+    "question": "普通问答重在回答当前问题；工作流智能体会拆任务、用工具、逐步推进。",
+    "answer": true
+  },
+  {
+    "id": "4-07",
+    "lesson": 4,
+    "type": "true_false",
+    "question": "Session ID 只在初始化时用一次，执行工作流时不再需要。",
+    "answer": false
+  },
+  {
+    "id": "4-08",
+    "lesson": 4,
+    "type": "true_false",
+    "question": "output_msg 是中间消息，stream_msg 是最终输出。",
+    "answer": false
+  },
+  {
+    "id": "4-09",
+    "lesson": 4,
+    "type": "true_false",
+    "question": "Web_Search、Calculator、Weather_API 都是课堂举例的可调用工具。",
+    "answer": true
+  },
+  {
+    "id": "4-10",
+    "lesson": 4,
+    "type": "true_false",
+    "question": "初始化时就发送具体 user_input，并立即取得最终答案。",
+    "answer": false
+  },
+  {
+    "id": "4-11",
+    "lesson": 4,
+    "type": "fill_blank",
+    "question": "四个核心概念包括智能体、＿＿（需完成的任务）、工具和思考链。",
+    "answer": [
+      [
+        "目标",
+        "Goal",
+        "任务目标"
+      ]
+    ]
+  },
+  {
+    "id": "4-12",
+    "lesson": 4,
+    "type": "fill_blank",
+    "question": "先＿＿以取得 Session ID，再传入数据执行工作流。",
+    "answer": [
+      [
+        "初始化会话",
+        "建立会话",
+        "创建会话"
+      ]
+    ]
+  },
+  {
+    "id": "4-13",
+    "lesson": 4,
+    "type": "fill_blank",
+    "question": "初始化请求中，workflow_id 指定的是哪个＿＿？",
+    "answer": [
+      [
+        "工作流",
+        "Workflow"
+      ]
+    ]
+  },
+  {
+    "id": "4-14",
+    "lesson": 4,
+    "type": "fill_blank",
+    "question": "教师将会话机制类比为「＿＿」，将事件流类比为「任务进度日志」。",
+    "answer": [
+      [
+        "专属聊天窗口",
+        "独立会话",
+        "带编号的工单"
+      ]
+    ]
+  },
+  {
+    "id": "4-15",
+    "lesson": 4,
+    "type": "fill_blank",
+    "question": "终端输出里的＿＿事件表示最终结果，而不是中间进度。",
+    "answer": [
+      [
+        "output_msg"
+      ]
+    ]
+  },
+  {
+    "id": "4-16",
+    "lesson": 4,
+    "type": "short_answer",
+    "question": "说明工作流智能体与普通问答的区别。举实际生活例子，写明目标、工具和执行步骤。",
+    "answer": "校园借书助手：目标是找今天可借的书；问书名→用馆藏工具查可用副本→用开放时间工具查可取时间→给出结果。库存查不到就明确说明，不猜测。"
+  },
+  {
+    "id": "4-17",
+    "lesson": 4,
+    "type": "short_answer",
+    "question": "写出两次 API 调用分别传什么、读什么。Session ID 为什么不能丢？",
+    "answer": "第一次传 workflow_id 初始化，保存响应的 session_id，再从 input 事件找 node_id、message_id；第二次带回同一 workflow_id、session_id、message_id，把用户输入放到相应节点。最后取 output_msg，不能拿 stream_msg 当答案。会话 ID 防止两个执行实例的输入串线。"
+  },
+  {
+    "id": "5-01",
+    "lesson": 5,
+    "type": "single_choice",
+    "question": "按课件的分工，什么负责获取外部数据？",
+    "options": {
+      "A": "Model（模型）",
+      "B": "Context（上下文）",
+      "C": "Provider（提供器）",
+      "D": "ReAct（推理-行动循环）"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "5-02",
+    "lesson": 5,
+    "type": "single_choice",
+    "question": "基础 LLM 和配了 MCP 的智能体的主要区别是什么？",
+    "options": {
+      "A": "基础 LLM 可直接使用外部工具",
+      "B": "MCP 智能体可通过工具获取实时信息",
+      "C": "MCP 智能体只有静态知识",
+      "D": "没有工具的 LLM 能直接获得实时信息"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "5-03",
+    "lesson": 5,
+    "type": "single_choice",
+    "question": "课件所说的 Synthesis（合成）是指什么？",
+    "options": {
+      "A": "选 Provider",
+      "B": "给 Provider 发指令",
+      "C": "Provider 返回数据",
+      "D": "综合上下文生成最终回答"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "5-04",
+    "lesson": 5,
+    "type": "single_choice",
+    "question": "为什么设置独立的 Provider 层？",
+    "options": {
+      "A": "减少模型算量",
+      "B": "提高数据安全性",
+      "C": "专业分工、减少复杂度",
+      "D": "简化用户界面"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "5-05",
+    "lesson": 5,
+    "type": "single_choice",
+    "question": "课件用三种角色类比 MCP，以下哪项不在这三种角色里？",
+    "options": {
+      "A": "Model",
+      "B": "Context",
+      "C": "Provider",
+      "D": "ReAct"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "5-06",
+    "lesson": 5,
+    "type": "true_false",
+    "question": "配置 MCP 工具以后，智能体可以调用工具获取实时信息。",
+    "answer": true
+  },
+  {
+    "id": "5-07",
+    "lesson": 5,
+    "type": "true_false",
+    "question": "没有外部工具的基础 LLM 可以直接访问互联网取得最新信息。",
+    "answer": false
+  },
+  {
+    "id": "5-08",
+    "lesson": 5,
+    "type": "true_false",
+    "question": "按课件所讲，Provider 执行工具调用、获取返回给模型的上下文。",
+    "answer": true
+  },
+  {
+    "id": "5-09",
+    "lesson": 5,
+    "type": "true_false",
+    "question": "按课堂材料，Context 通常以自然语言形式存储，而非结构化数据。",
+    "answer": false
+  },
+  {
+    "id": "5-10",
+    "lesson": 5,
+    "type": "true_false",
+    "question": "在课堂 MCP 工具的 JSON 配置中，command 字段用来指定要调用的具体 Provider。",
+    "answer": false
+  },
+  {
+    "id": "5-11",
+    "lesson": 5,
+    "type": "fill_blank",
+    "question": "课件举例中，处理数据并生成结果的是＿＿。",
+    "answer": [
+      [
+        "Model",
+        "模型"
+      ]
+    ]
+  },
+  {
+    "id": "5-12",
+    "lesson": 5,
+    "type": "fill_blank",
+    "question": "Reasoning 阶段，智能体根据任务需求选择合适的＿＿。",
+    "answer": [
+      [
+        "Provider",
+        "提供器",
+        "工具"
+      ]
+    ]
+  },
+  {
+    "id": "5-13",
+    "lesson": 5,
+    "type": "fill_blank",
+    "question": "基础 LLM 的主要知识局限在于依赖＿＿知识。",
+    "answer": [
+      [
+        "静态",
+        "静态知识"
+      ]
+    ]
+  },
+  {
+    "id": "5-14",
+    "lesson": 5,
+    "type": "fill_blank",
+    "question": "课件举例中，连接模型与外部世界的关键角色是＿＿。",
+    "answer": [
+      [
+        "Provider",
+        "提供器"
+      ]
+    ]
+  },
+  {
+    "id": "5-15",
+    "lesson": 5,
+    "type": "fill_blank",
+    "question": "课程建议以＿＿形式传递工具返回的上下文。",
+    "answer": [
+      [
+        "JSON",
+        "结构化数据",
+        "JSON 等结构化数据"
+      ]
+    ]
+  },
+  {
+    "id": "5-16",
+    "lesson": 5,
+    "type": "short_answer",
+    "question": "为什么把调用外部 API 的工作封装在独立 Provider 中，而不是让模型自己处理所有细节？",
+    "answer": "Provider 封装调用细节、参数校验和超时处理，用统一结构返回数据，便于集中设权限、单独测试和替换数据源。"
+  },
+  {
+    "id": "5-17",
+    "lesson": 5,
+    "type": "short_answer",
+    "question": "设计一个查询当前天气并推荐户外活动的智能体，描述它的工作流程。",
+    "answer": "确认城市和日期→必要时获取当地时间→查天气与预警→核对来源和更新时间→根据降水、风力等推荐活动。无法取数就分项说明，不编天气。"
+  },
+  {
+    "id": "6-01",
+    "lesson": 6,
+    "type": "single_choice",
+    "question": "本课 Chat Completions 接口中，哪个参数选择智能体及其工具配置？",
+    "options": {
+      "A": "headers",
+      "B": "url",
+      "C": "model",
+      "D": "messages"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "6-02",
+    "lesson": 6,
+    "type": "single_choice",
+    "question": "哪个 HTTP 请求头说明发给服务器的请求体类型？",
+    "options": {
+      "A": "Content-Length",
+      "B": "Accept",
+      "C": "Content-Type",
+      "D": "User-Agent"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "6-03",
+    "lesson": 6,
+    "type": "single_choice",
+    "question": "请求体的哪项存放用户提问？",
+    "options": {
+      "A": "model",
+      "B": "temperature",
+      "C": "messages",
+      "D": "url"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "6-04",
+    "lesson": 6,
+    "type": "single_choice",
+    "question": "哪个参数用来调节生成内容的采样随机性？",
+    "options": {
+      "A": "model",
+      "B": "temperature",
+      "C": "messages",
+      "D": "headers"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "6-05",
+    "lesson": 6,
+    "type": "single_choice",
+    "question": "本实验对比基础 LLM 与 MCP 智能体时，调用请求主要换了什么？",
+    "options": {
+      "A": "API 地址",
+      "B": "请求头",
+      "C": "model ID",
+      "D": "messages 内容"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "6-06",
+    "lesson": 6,
+    "type": "true_false",
+    "question": "在本实验的 API 里，model 只能选底层模型型号，不涉及助手的工具配置。",
+    "answer": false
+  },
+  {
+    "id": "6-07",
+    "lesson": 6,
+    "type": "true_false",
+    "question": "按本课的 requests 示例，先用 json.dumps() 序列化字典，再用 data 参数发送。",
+    "answer": true
+  },
+  {
+    "id": "6-08",
+    "lesson": 6,
+    "type": "true_false",
+    "question": "API 抽象层可以隐藏后台的复杂实现，让前端接口更简洁。",
+    "answer": true
+  },
+  {
+    "id": "6-09",
+    "lesson": 6,
+    "type": "true_false",
+    "question": "对同一个依赖实时数据的问题，基础助手与工具助手可因 model ID 指向不同配置而表现出明显差异。",
+    "answer": true
+  },
+  {
+    "id": "6-10",
+    "lesson": 6,
+    "type": "true_false",
+    "question": "HTTP 请求头总能省略，不会影响接口调用。",
+    "answer": false
+  },
+  {
+    "id": "6-11",
+    "lesson": 6,
+    "type": "fill_blank",
+    "question": "本课的 model 参数决定使用哪个＿＿及其工具配置。",
+    "answer": [
+      [
+        "智能体",
+        "助手"
+      ]
+    ]
+  },
+  {
+    "id": "6-12",
+    "lesson": 6,
+    "type": "fill_blank",
+    "question": "在请求中更换＿＿参数，可以切换不同能力的助手。",
+    "answer": [
+      [
+        "model"
+      ]
+    ]
+  },
+  {
+    "id": "6-13",
+    "lesson": 6,
+    "type": "fill_blank",
+    "question": "请求体里的 messages 存放＿＿。",
+    "answer": [
+      [
+        "用户提问及对话历史",
+        "用户提问",
+        "用户消息",
+        "消息列表"
+      ]
+    ]
+  },
+  {
+    "id": "6-14",
+    "lesson": 6,
+    "type": "fill_blank",
+    "question": "temperature 控制生成回答的＿＿。",
+    "answer": [
+      [
+        "随机性"
+      ]
+    ]
+  },
+  {
+    "id": "6-15",
+    "lesson": 6,
+    "type": "fill_blank",
+    "question": "API 将后端实现封装起来，使前端接口更加＿＿。",
+    "answer": [
+      [
+        "简洁",
+        "简单"
+      ]
+    ]
+  },
+  {
+    "id": "6-16",
+    "lesson": 6,
+    "type": "short_answer",
+    "question": "解释本课 model 参数不只是底层模型名的原因，并举例。",
+    "answer": "本课后端用 model ID 选择已配置的助手。保持地址和提问相同，基础助手没有实时取数能力，换成挂好时间工具的助手后可以依据工具结果答。"
+  },
+  {
+    "id": "6-17",
+    "lesson": 6,
+    "type": "short_answer",
+    "question": "怎样从 JSON 响应中提取助手的最终回答？统一 API 有什么价值？",
+    "answer": "检查 HTTP 状态，再用 response.json() 解析并验证 choices 非空，取 choices[0].message.content。统一 API 把后端模型路由与工具调度封装起来，调用方不必分别对接每个工具。"
+  },
+  {
+    "id": "7-01",
+    "lesson": 7,
+    "type": "single_choice",
+    "question": "哪项不是本课 RAG 知识库的必要步骤？",
+    "options": {
+      "A": "文本切分",
+      "B": "向量化",
+      "C": "模型微调",
+      "D": "检索"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "7-02",
+    "lesson": 7,
+    "type": "single_choice",
+    "question": "课件把哪种技术比作给模型外接 U 盘？",
+    "options": {
+      "A": "RAG",
+      "B": "微调",
+      "C": "预训练",
+      "D": "迁移学习"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "7-03",
+    "lesson": 7,
+    "type": "single_choice",
+    "question": "课件里用于语义检索的「数字指纹」指什么？",
+    "options": {
+      "A": "文本唯一 ID",
+      "B": "文本的向量表示",
+      "C": "文档加密签名",
+      "D": "文档版本号"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "7-04",
+    "lesson": 7,
+    "type": "single_choice",
+    "question": "文档切分太大或太小，各有什么问题？",
+    "options": {
+      "A": "太大可能降低检索效率，太小可能丢上下文",
+      "B": "太大使上下文多，太小使检索更快",
+      "C": "太大丢上下文，太小降低效率",
+      "D": "太大提升效率，太小导致上下文过多"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "7-05",
+    "lesson": 7,
+    "type": "single_choice",
+    "question": "哪一步把用户问题转换成向量？",
+    "options": {
+      "A": "文本切分",
+      "B": "向量化",
+      "C": "检索",
+      "D": "增强生成"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "7-06",
+    "lesson": 7,
+    "type": "true_false",
+    "question": "未接资料的通用模型在特定专业领域可能存在知识盲区。",
+    "answer": true
+  },
+  {
+    "id": "7-07",
+    "lesson": 7,
+    "type": "true_false",
+    "question": "RAG 依靠微调模型来实时更新自己的知识库。",
+    "answer": false
+  },
+  {
+    "id": "7-08",
+    "lesson": 7,
+    "type": "true_false",
+    "question": "向量化是把文本转换成数学向量的过程。",
+    "answer": true
+  },
+  {
+    "id": "7-09",
+    "lesson": 7,
+    "type": "true_false",
+    "question": "RAG 先找相关上下文，再把它和问题一起交给生成模型。",
+    "answer": true
+  },
+  {
+    "id": "7-10",
+    "lesson": 7,
+    "type": "true_false",
+    "question": "任何格式的文档都能直接入库，无需解析或预处理。",
+    "answer": false
+  },
+  {
+    "id": "7-11",
+    "lesson": 7,
+    "type": "fill_blank",
+    "question": "RAG 通过＿＿和＿＿协同来提高回答准确性。",
+    "answer": [
+      [
+        "检索"
+      ],
+      [
+        "生成"
+      ]
+    ]
+  },
+  {
+    "id": "7-12",
+    "lesson": 7,
+    "type": "fill_blank",
+    "question": "将长文档切成便于建立索引与查找的短段，称为＿＿。",
+    "answer": [
+      [
+        "文本切分",
+        "切分",
+        "分块",
+        "Chunking"
+      ]
+    ]
+  },
+  {
+    "id": "7-13",
+    "lesson": 7,
+    "type": "fill_blank",
+    "question": "将问题与文档片段转换成向量的步骤叫＿＿。",
+    "answer": [
+      [
+        "向量化",
+        "Embedding"
+      ]
+    ]
+  },
+  {
+    "id": "7-14",
+    "lesson": 7,
+    "type": "fill_blank",
+    "question": "在平台创建知识库助手，要＿＿文档，再配置＿＿并把它关联到智能体。",
+    "answer": [
+      [
+        "上传",
+        "导入"
+      ],
+      [
+        "知识库"
+      ]
+    ]
+  },
+  {
+    "id": "7-15",
+    "lesson": 7,
+    "type": "fill_blank",
+    "question": "企业客服、＿＿查询和智能投研都是课件举例的 RAG 应用。",
+    "answer": [
+      [
+        "内部知识库",
+        "知识库"
+      ]
+    ]
+  },
+  {
+    "id": "7-16",
+    "lesson": 7,
+    "type": "short_answer",
+    "question": "RAG 和微调有什么主要区别？什么时候用知识库更合适？",
+    "answer": "RAG 查外部资料，不改模型权重，适合常更新且需要出处的知识；微调用样本调整模型权重，更适合调整风格或任务表现，不会自动获得引用依据。"
+  },
+  {
+    "id": "7-17",
+    "lesson": 7,
+    "type": "short_answer",
+    "question": "描述在课堂平台上建立、挂载并测试知识库助手的过程，解释每一步的用途。",
+    "answer": "建库并选嵌入模型→上传可用文档→解析、切片、向量化并建索引→挂到智能体→要求据资料回答。用同题对照有库／无库，再问一条资料没写的事实。核对答案和原文：检索命中不代表最终答案或引文正确。"
+  },
+  {
+    "id": "8-01",
+    "lesson": 8,
+    "type": "single_choice",
+    "question": "HTTP 请求的哪一部分用于区分 GET 和 POST？",
+    "options": {
+      "A": "URL",
+      "B": "请求方法",
+      "C": "请求头",
+      "D": "请求体"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "8-02",
+    "lesson": 8,
+    "type": "single_choice",
+    "question": "以下哪个不是 JSON 的结构符号？",
+    "options": {
+      "A": "大括号 {}",
+      "B": "方括号 []",
+      "C": "冒号 :",
+      "D": "问号 ?"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "8-03",
+    "lesson": 8,
+    "type": "single_choice",
+    "question": "本课通过哪个参数把多轮历史传给 API？",
+    "options": {
+      "A": "model",
+      "B": "messages",
+      "C": "temperature",
+      "D": "stream"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "8-04",
+    "lesson": 8,
+    "type": "single_choice",
+    "question": "Python requests 通过哪个方法发送 POST？",
+    "options": {
+      "A": "get()",
+      "B": "post()",
+      "C": "put()",
+      "D": "delete()"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "8-05",
+    "lesson": 8,
+    "type": "single_choice",
+    "question": "Chat Completions 的哪个参数影响生成的随机性？",
+    "options": {
+      "A": "model",
+      "B": "messages",
+      "C": "temperature",
+      "D": "stream"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "8-06",
+    "lesson": 8,
+    "type": "true_false",
+    "question": "API 是应用程序编程接口，用于不同软件之间通信。",
+    "answer": true
+  },
+  {
+    "id": "8-07",
+    "lesson": 8,
+    "type": "true_false",
+    "question": "按本课 HTTP 用法，GET 可依靠请求体传送大量数据。",
+    "answer": false
+  },
+  {
+    "id": "8-08",
+    "lesson": 8,
+    "type": "true_false",
+    "question": "JSON 对象中，各个键值对之间用逗号隔开。",
+    "answer": true
+  },
+  {
+    "id": "8-09",
+    "lesson": 8,
+    "type": "true_false",
+    "question": "在本实验的调用方式下，如果每次只发当前问题，模型也知道前面聊了什么。",
+    "answer": false
+  },
+  {
+    "id": "8-10",
+    "lesson": 8,
+    "type": "true_false",
+    "question": "Python 可以不导入 requests 就直接调用 requests 的方法。",
+    "answer": false
+  },
+  {
+    "id": "8-11",
+    "lesson": 8,
+    "type": "fill_blank",
+    "question": "POST 请求中，说明请求体数据格式的头字段是＿＿。",
+    "answer": [
+      [
+        "Content-Type"
+      ]
+    ]
+  },
+  {
+    "id": "8-12",
+    "lesson": 8,
+    "type": "fill_blank",
+    "question": "JSON 的对象由＿＿包住。",
+    "answer": [
+      [
+        "大括号 {}",
+        "大括号",
+        "{}"
+      ]
+    ]
+  },
+  {
+    "id": "8-13",
+    "lesson": 8,
+    "type": "fill_blank",
+    "question": "代码中，通常用＿＿保存多轮对话历史。",
+    "answer": [
+      [
+        "messages"
+      ]
+    ]
+  },
+  {
+    "id": "8-14",
+    "lesson": 8,
+    "type": "fill_blank",
+    "question": "requests 中解析 JSON 响应用＿＿。",
+    "answer": [
+      [
+        "response.json()",
+        "resp.json()",
+        ".json()",
+        "json()"
+      ]
+    ]
+  },
+  {
+    "id": "8-15",
+    "lesson": 8,
+    "type": "fill_blank",
+    "question": "影响生成内容随机性的参数是＿＿。",
+    "answer": [
+      [
+        "temperature"
+      ]
+    ]
+  },
+  {
+    "id": "8-16",
+    "lesson": 8,
+    "type": "short_answer",
+    "question": "列出 HTTP 请求的基本组成，并说明各自用途。",
+    "answer": "方法指定操作；URL 定位资源；请求头描述格式、认证等元信息；请求体按需要传递数据。状态码属于响应，不属于请求。"
+  },
+  {
+    "id": "8-17",
+    "lesson": 8,
+    "type": "short_answer",
+    "question": "多轮对话里的 messages 有什么作用？每次问答后怎样更新？",
+    "answer": "messages 按顺序保存 role 和 content。把新 user 消息与必要历史一起发给模型，收到成功响应再追加真实 assistant 回复。这样「它在哪间教室？」仍能指向上一轮已经提到的活动。请求失败不补造回复。"
+  }
+]

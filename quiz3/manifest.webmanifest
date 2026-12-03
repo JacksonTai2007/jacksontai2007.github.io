@@ -1,0 +1,17 @@
+{
+  "name": "智能体设计宝典 · 决赛练习",
+  "short_name": "智能体题库",
+  "description": "华为 ICT 大赛澳门站 AI 创新赛道课堂测试 136 题：按课次与题型练习，决赛必答、抢答限时模拟。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#f5f3ee",
+  "lang": "zh-Hans",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
