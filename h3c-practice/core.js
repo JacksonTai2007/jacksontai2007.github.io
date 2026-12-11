@@ -134,6 +134,11 @@
     return v == null ? "" : String(v).trim();
   }
 
+  function readImages(value) {
+    return Array.isArray(value) ? value.filter((src) =>
+      typeof src === "string" && /^data:image\/(?:png|jpe?g|gif|webp|bmp|x-ms-bmp);base64,[a-z\d+/]+=*$/i.test(src)) : [];
+  }
+
   function normalizeQuestion(q, index, notes) {
     if (!q || typeof q !== "object" || Array.isArray(q)) fail("第 " + (index + 1) + " 条不是有效的题目");
     const id = String(q.id == null ? index + 1 : q.id).trim();
@@ -147,8 +152,7 @@
     const out = {
       id, lesson: lessonKey(q), type, stem,
       historical: q.historical === true,
-      images: Array.isArray(q.images) ? q.images.filter((src) =>
-        typeof src === "string" && /^data:image\/(?:png|jpe?g|gif|webp|bmp|x-ms-bmp);base64,[a-z\d+/]+=*$/i.test(src)) : [],
+      images: readImages(q.images), noteImages: readImages(q.explanationImages),
       options: [], answer: null, answers: [], truth: null, blanks: [], holes: 0, reference: "",
       note: String(ownNote != null && ownNote !== "" ? ownNote : (notes && notes[id]) || "").trim(),
     };

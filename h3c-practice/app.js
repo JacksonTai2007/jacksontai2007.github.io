@@ -97,8 +97,8 @@
 
   /* ---------- 题库载入 ---------- */
   const h3c = {
-    id: "gb0-192", title: "H3CNE-RS+ 题库练习", short: "H3CNE-RS+", kicker: "GB0-192",
-    disclaimer: "用于个人复习，历史参考题与常规题已分章。",
+    id: "gb0-191", title: "H3CNE 题库练习", short: "GB0-191 V7.0", kicker: "GB0-191 · V7.0",
+    disclaimer: "题库来源：H3CNE（GB0-191）V7.0题库 by hh010。",
   };
 
   async function loadIndex() {
@@ -124,10 +124,11 @@
   function embeddedQuestions() {
     const inline = $("#question-bank");
     if (!inline?.textContent.trim()) throw new Error("找不到内嵌题库");
+    if (inline.dataset.bankId !== h3c.id) throw new Error("题库版本不匹配，请刷新页面");
     const rows = JSON.parse(inline.textContent);
     if (!Array.isArray(rows)) throw new Error("内嵌题库应为题目数组");
     return rows.map((q) => {
-      const converted = { ...q, question: q.text, historical: /^10(?:[\s\-－—.．]|$)|历史参考/.test(q.chapter || "") };
+      const converted = { ...q, question: q.text, historical: q.historical === true || /历史参考/.test(q.chapter || "") };
       if (q.type === "text") converted.type = "short";
       if (q.type === "single") converted.answer = q.answer[0];
       if (q.type === "judge") {
@@ -302,7 +303,8 @@
     if (segs.length && /.html?$/i.test(segs[segs.length - 1])) segs.pop();
     $("#hero-kicker").innerHTML = '<span class="p">~/</span>' + esc(segs.pop() || "quiz") + (bank.kicker ? '<span class="sep">·</span>' + esc(bank.kicker) : "");
     $("#hero-title").textContent = bank.title;
-    $("#hero-lead").textContent = bank.description || "共 " + bank.count + " 题" + (historyInBank() ? "（含历史参考题）" : "") + "。支持按章节、题型练习。";
+    $("#hero-lead").textContent = bank.description || "共 " + bank.count + " 题" + (historyInBank() ? "（含历史参考题）" : "") +
+      "。支持按" + (bank.lessons.length ? "章节、" : "") + "题型练习。";
 
     const row = $("#bank-row"), sel = $("#bank-select");
     row.hidden = banksIndex.length < 2;
@@ -466,14 +468,23 @@
       return (fill && fill(k)) || '<span class="blank-line" role="img" aria-label="空格"></span>';
     });
     if (!q.images.length) return '<p class="stem">' + segment(q.stem) + "</p>";
-    const parts = q.stem.split("[Image]");
-    const body = parts.map((text, index) => (index && q.images[index - 1] ? figuresHtml([q.images[index - 1]], index) : "") + segment(text)).join("");
-    return '<div class="stem">' + body + "</div>" + figuresHtml(q.images.slice(parts.length - 1), parts.length);
+    return '<div class="stem">' + inlineFigures(q.stem, q.images, "题目附图", segment) + "</div>";
   }
-  function figuresHtml(images, start) {
+  function inlineFigures(text, images, label, segment = esc) {
+    if (!images.length) return segment(text);
+    const parts = text.split("[Image]");
+    return parts.map((part, i) => (i && images[i - 1] ? figuresHtml([images[i - 1]], i, label) : "") + segment(part)).join("") +
+      figuresHtml(images.slice(parts.length - 1), parts.length, label);
+  }
+  function figuresHtml(images, start, label) {
     if (!images.length) return "";
     return '<div class="question-figures">' + images.map((src, i) =>
-      '<img class="question-figure" src="' + esc(src) + '" alt="题目附图 ' + (i + start) + '" loading="lazy" decoding="async">').join("") + "</div>";
+      '<img class="question-figure" src="' + esc(src) + '" alt="' + label + " " + (i + start) + '" loading="lazy" decoding="async">').join("") + "</div>";
+  }
+  function noteHtml(q, cls) {
+    return q.note || q.noteImages.length
+      ? '<div class="' + cls + '"><span class="k">解析</span>' + inlineFigures(q.note, q.noteImages, "解析附图") + "</div>"
+      : "";
   }
   function blankInput(q, k, value) {
     const many = q.blanks.length > 1, label = many ? "第 " + (k + 1) + " 空" : "作答";
@@ -548,7 +559,7 @@
   function feedbackHtml(q, v, fresh) {
     if (!v.show) return "";
     const s = session, id = q.id, r = records[id];
-    const note = q.note ? '<span class="fb-note"><span class="k">解析</span>' + esc(q.note) + "</span>" : "";
+    const note = noteHtml(q, "fb-note");
     const box = (tone, ic, inner) => '<div class="feedback ' + tone + (fresh ? " in" : "") + '"><span class="fb-ic">' + icon(ic) + "</span><div>" + inner + "</div></div>";
     if (v.memo) return box("", "eye", '<span class="fb-title">答案</span>' + answerLines(q) + note);
     if (v.revealed) return box("wait", "eye", '<span class="fb-title">参考答案 · 对照后自评</span>' + answerLines(q) + note);
@@ -853,7 +864,7 @@
     return '<li class="review"><div class="row">' + metaHtml(q) + '<span class="tools">' + favBtn(q) + "</span></div>" +
       stemHtml(q) + '<div class="ans"><div><span class="k">你的作答</span>' + mine + "</div>" +
       '<div><span class="k">' + (q.type === "short" ? "参考答案" : "正确答案") + "</span>" + right + "</div>" +
-      (q.note ? '<div class="note"><span class="k">解析</span>' + esc(q.note) + "</div>" : "") + "</div></li>";
+      noteHtml(q, "note") + "</div></li>";
   }
   function confetti() {
     if (!motionOn() || !document.body.animate) return;
@@ -945,10 +956,10 @@
     else if (q.type === "blank") body = '<div class="ans ans-only">' + q.blanks.map((g, k) => '<div><span class="k">' + (q.blanks.length > 1 ? "第 " + (k + 1) + " 空" : "答案") + '</span><span class="ok">' + esc(g[0]) + "</span>" +
       (g.length > 1 ? '<span class="muted">　也可以填：' + esc(g.slice(1).join(" / ")) + "</span>" : "") + "</div>").join("") + "</div>";
     else body = '<div class="ans ans-only"><div><span class="k">参考答案</span><span class="ref">' + esc(q.reference) + "</span></div></div>";
-    const note = q.note ? '<div class="ans ans-only"><div class="note"><span class="k">解析</span>' + esc(q.note) + "</div></div>" : "";
+    const note = noteHtml(q, "note");
     return '<li class="item"><div class="row">' + metaHtml(q) + '<span class="st">' + st + '</span><span class="tools">' + favBtn(q) +
       '<button class="mini" type="button" data-go="' + esc(q.id) + '" aria-label="从这题开始练习" title="从这题开始练习">' + icon("play") + "</button></span></div>" +
-      stemHtml(q) + body + note + "</li>";
+      stemHtml(q) + body + (note ? '<div class="ans ans-only">' + note + "</div>" : "") + "</li>";
   }
   function applyBrowse() {
     const list = bank.questions.filter(browseMatch);
@@ -983,8 +994,10 @@
       esc(lessonNo(l.key)) + "</span><b>" + esc(l.title || lessonShort(l.key)) + "</b><small>" + l.count + " 题</small></button>").join("") + "</div>" : "";
     const typesHtml = "<h3>题型</h3><div class=\"chips\">" + bank.types.map((t) => '<button class="chip" type="button" data-type="' + t + '" aria-pressed="' + scope.types.includes(t) + '">' + C.TYPE_LABEL[t] +
       " <small>" + bank.questions.filter((q) => q.type === t).length + "</small></button>").join("") + "</div>";
-    openModal("<h2>练习范围 " + closeBtn + "</h2><p>选择要练的章节和题型；不选则练全部常规题。也可以直接选择历史参考章节。</p>" + lessonsHtml + typesHtml +
-      (historyInBank() ? '<label class="field"><span class="lbl">不限章节时包含历史参考题</span><input type="checkbox" id="scope-history"' + (scope.includeHistory ? " checked" : "") + "></label>" : "") +
+    const hasHistory = historyInBank();
+    const guide = "选择要练的" + (bank.lessons.length ? "章节和" : "") + "题型；不选则练" + (hasHistory ? "全部常规题。也可以直接选择历史参考章节。" : "全部题目。");
+    openModal("<h2>练习范围 " + closeBtn + "</h2><p>" + guide + "</p>" + lessonsHtml + typesHtml +
+      (hasHistory ? '<label class="field"><span class="lbl">不限章节时包含历史参考题</span><input type="checkbox" id="scope-history"' + (scope.includeHistory ? " checked" : "") + "></label>" : "") +
       '<div class="btn-row"><button class="btn" type="button" data-act="all">恢复全部</button><button class="btn primary" type="button" data-close="1" id="scope-done"></button></div>',
       (e) => {
         const pick = e.target.closest("[data-lesson], [data-type]");

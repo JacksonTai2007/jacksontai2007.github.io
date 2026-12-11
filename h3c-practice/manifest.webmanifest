@@ -1,7 +1,7 @@
 {
-  "name": "H3CNE-RS+（GB0-192）题库练习",
+  "name": "H3CNE（GB0-191）V7.0 题库练习",
   "short_name": "H3CNE 题库",
-  "description": "H3CNE-RS+ GB0-192 章节练习、错题复习与答案解析。",
+  "description": "H3CNE GB0-191 V7.0 原版题库，支持手机练习与错题复习。",
   "id": "./",
   "start_url": "./",
   "scope": "./",

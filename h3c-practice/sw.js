@@ -5,9 +5,9 @@
    同一个域名下还有别的站点，所以只管理自己前缀的缓存。
    ============================================================ */
 const PREFIX = "h3c-practice-";
-const CACHE = PREFIX + "v1";
+const CACHE = PREFIX + "v2";
 const SHELL = [
-  "./", "./app.css", "./core.js", "./app.js",
+  "./", "./app.css", "./core.js?v=gb0-191-v7", "./app.js?v=gb0-191-v7",
   "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png",
 ];
 const NETWORK_WAIT = 3000;
