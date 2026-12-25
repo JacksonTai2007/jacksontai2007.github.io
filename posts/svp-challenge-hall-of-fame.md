@@ -144,6 +144,6 @@ Claude 起了一个 10 个代理的工作流：三个代理分别做耗时剖析
 
 ## 开源仓库
 
-全部策略、脚本、补丁、每条纪录的提交包（含精确范数和种子）、基准测试日志和这六天的编年记录都在开源仓库 [https://github.com/JacksonTai2007/svp-challenge-colab-harvest](https://github.com/JacksonTai2007/svp-challenge-colab-harvest) 。里面没有任何隧道口令和密钥，验证脚本和当时锁定的版本一致；任何人都可以用官网生成器和仓库里的向量复核每一条纪录。
+全部策略、脚本、补丁、每条纪录的提交包（含精确范数和种子）、基准测试日志和这六天的编年记录都在开源仓库 [https://github.com/JacksonTai2007/svp-challenge-records](https://github.com/JacksonTai2007/svp-challenge-records) 。里面没有任何隧道口令和密钥，验证脚本和当时锁定的版本一致；任何人都可以用官网生成器和仓库里的向量复核每一条纪录。
 
 名人堂页面：[latticechallenge.org/svp-challenge/halloffame.php](https://www.latticechallenge.org/svp-challenge/halloffame.php)
