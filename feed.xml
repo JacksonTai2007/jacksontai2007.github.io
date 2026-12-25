@@ -6,7 +6,15 @@
     <description>逆向工程与移动安全的技术笔记 —— Android 逆向、漏洞分析、Python 自动化与前端。</description>
     <language>zh-CN</language>
     <atom:link href="https://jacksontai2007.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>六天、两个 AI 代理、十五条格密码名人堂纪录：我的 SVP Challenge 工作记</title>
+      <link>https://jacksontai2007.github.io/post.html?id=svp-challenge-hall-of-fame</link>
+      <guid isPermaLink="true">https://jacksontai2007.github.io/post.html?id=svp-challenge-hall-of-fame</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>密码学</category>
+      <description>在 Google Colab 的 A100 上，用开源筛法框架和两个 AI 编程代理打了六天 SVP Challenge：15 条验证纪录、13 个维度在榜。讲策略、讲提速 39% 的那个发现，也讲丢掉的 135 和被拒的 133。</description>
+    </item>
     <item>
       <title>进了 PHP 安全公告的致谢名单：CVE-2026-115560 复现与上报记录</title>
       <link>https://jacksontai2007.github.io/post.html?id=cve-2026-115560</link>

@@ -1,12 +1,33 @@
 {
   "posts": [
     {
+      "id": "svp-challenge-hall-of-fame",
+      "featured": true,
+      "title": "六天、两个 AI 代理、十五条格密码名人堂纪录：我的 SVP Challenge 工作记",
+      "date": "2026-12-25",
+      "category": "密码学",
+      "tags": [
+        "SVP Challenge",
+        "格密码",
+        "G6K",
+        "GPU",
+        "AI Agent",
+        "Claude Code"
+      ],
+      "excerpt": "在 Google Colab 的 A100 上，用开源筛法框架和两个 AI 编程代理打了六天 SVP Challenge：15 条验证纪录、13 个维度在榜。讲策略、讲提速 39% 的那个发现，也讲丢掉的 135 和被拒的 133。"
+    },
+    {
       "id": "cve-2026-115560",
       "featured": true,
       "title": "进了 PHP 安全公告的致谢名单：CVE-2026-115560 复现与上报记录",
       "date": "2026-11-20",
       "category": "安全",
-      "tags": ["PHP", "CVE", "漏洞复现", "安全研究"],
+      "tags": [
+        "PHP",
+        "CVE",
+        "漏洞复现",
+        "安全研究"
+      ],
       "excerpt": "PHP 11 月 19 日公开了 CVE-2026-115560，公告致谢的五位报告者里有我。漏洞不是我发现的，我的报告被判为重复；这篇讲它补充了什么：不需要 gadget 类，一个上传请求就能改写 $_SESSION 里的权限字段。"
     },
     {
@@ -15,7 +36,12 @@
       "title": "cc-unlock：给 AI Coding Agent 搭一套安全研究上下文框架",
       "date": "2026-06-28",
       "category": "安全",
-      "tags": ["Claude Code", "安全研究", "逆向工程", "AI工具"],
+      "tags": [
+        "Claude Code",
+        "安全研究",
+        "逆向工程",
+        "AI工具"
+      ],
       "excerpt": "做逆向和漏洞研究时，AI 助手总是「不知道你在干嘛」。cc-unlock 通过 CLAUDE.md 注入五层上下文框架，让 Claude Code 和 Codex 真正进入安全研究员的工作模式 —— 配置一次，跨模型复用。"
     },
     {
@@ -24,7 +50,12 @@
       "title": "把 GPT Image 2 提示词工程做成一个 Claude Skill",
       "date": "2026-06-20",
       "category": "AI",
-      "tags": ["Claude Skill", "提示词工程", "GPT Image 2", "AIGC"],
+      "tags": [
+        "Claude Skill",
+        "提示词工程",
+        "GPT Image 2",
+        "AIGC"
+      ],
       "excerpt": "我开源了一个 Claude Skill：用六段式协议 + 13 个模板 + 29 个场景配方，把模糊的画面想法变成可复现的 GPT Image 2 提示词。聊聊它解决什么问题、怎么设计、怎么上手。"
     },
     {
@@ -32,7 +63,10 @@
       "title": "Hello World：博客换新装",
       "date": "2026-06-01",
       "category": "杂谈",
-      "tags": ["公告", "FrontEnd"],
+      "tags": [
+        "公告",
+        "FrontEnd"
+      ],
       "excerpt": "把个人主页重构成了极简黑白风的技术博客 —— 零构建、纯静态、用 Markdown 写文章。聊聊为什么这么做，以及怎么往里加新文章。"
     },
     {
@@ -40,7 +74,11 @@
       "title": "逆向入门：用 IDA Pro 啃下第一个 CrackMe",
       "date": "2026-05-20",
       "category": "逆向",
-      "tags": ["IDA Pro", "逆向工程", "安全"],
+      "tags": [
+        "IDA Pro",
+        "逆向工程",
+        "安全"
+      ],
       "excerpt": "从静态分析到动态调试，记录一次完整的 CrackMe 求解过程，以及一个新手最容易踩的几个坑。"
     }
   ]
